@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPDev - Space Invaders</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>{GP} <span>Invaders</span></h1>
+        <div id="ui-overlay">
+            <img src="img/FondoInicio.png" alt="Intro" id="intro-gif">
+            <button id="start-btn">EMPEZAR PARTIDA</button>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+
+</html>

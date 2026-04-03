@@ -1,0 +1,71 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #050505;
+    color: #f4f4f4;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 { margin-bottom: 1rem; font-size: 2rem; color: #fff; }
+h1 span { color: #00dbc5; } /* Tu turquesa corporativo */
+
+canvas {
+    background-color: #000000;
+    border: 2px solid rgba(0, 219, 197, 0.3); /* Borde turquesa translúcido */
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+/* Contenedor relativo para que lo de dentro pueda flotar */
+.game-container {
+    position: relative;
+    text-align: center;
+}
+
+/* Capa de interfaz que flota sobre el canvas */
+#ui-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Estilo para tu GIF de intro */
+#intro-gif {
+    max-width: 400px;
+    border-radius: 10px;
+    /* box-shadow: 0 0 20px rgba(0, 219, 197, 0.5); */
+}
+
+/* Tu botón corporativo con los colores del portfolio */
+#start-btn {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #050505;
+    background-color: #00dbc5; /* Tu turquesa */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#start-btn:hover {
+    background-color: #ff4757; /* Cambia a tu rojo al pasar el ratón */
+    transform: scale(1.1);
+}
